@@ -33638,3 +33638,404 @@ requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://apne
 2026-11-28 09:41:32,228 | WARNING | Trends unavailable: [Errno 11] Resource deadlock avoided
 2026-11-28 09:41:32,244 | INFO | Sending daily brief to dio.tanton@gmail.com
 2026-11-28 09:41:33,594 | INFO | Email sent successfully
+Traceback (most recent call last):
+  File "/Users/diegotanton/opt/anaconda3/envs/news/lib/python3.12/urllib/request.py", line 1344, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+  File "/Users/diegotanton/opt/anaconda3/envs/news/lib/python3.12/http/client.py", line 1338, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+  File "/Users/diegotanton/opt/anaconda3/envs/news/lib/python3.12/http/client.py", line 1384, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+  File "/Users/diegotanton/opt/anaconda3/envs/news/lib/python3.12/http/client.py", line 1333, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "/Users/diegotanton/opt/anaconda3/envs/news/lib/python3.12/http/client.py", line 1093, in _send_output
+    self.send(msg)
+  File "/Users/diegotanton/opt/anaconda3/envs/news/lib/python3.12/http/client.py", line 1037, in send
+    self.connect()
+  File "/Users/diegotanton/opt/anaconda3/envs/news/lib/python3.12/http/client.py", line 1472, in connect
+    super().connect()
+  File "/Users/diegotanton/opt/anaconda3/envs/news/lib/python3.12/http/client.py", line 1003, in connect
+    self.sock = self._create_connection(
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/diegotanton/opt/anaconda3/envs/news/lib/python3.12/socket.py", line 841, in create_connection
+    for res in getaddrinfo(host, port, 0, SOCK_STREAM):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/diegotanton/opt/anaconda3/envs/news/lib/python3.12/socket.py", line 978, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 8] nodename nor servname provided, or not known
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/diegotanton/Developer/AdversarialLLMInvestor/scripts/position_manager.py", line 44, in <module>
+    main()
+  File "/Users/diegotanton/Developer/AdversarialLLMInvestor/scripts/position_manager.py", line 20, in main
+    engine = Engine(db, PaperBroker(), policy())
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/diegotanton/Developer/AdversarialLLMInvestor/scripts/trade_engine.py", line 56, in __init__
+    self.account = broker.account()
+                   ^^^^^^^^^^^^^^^^
+  File "/Users/diegotanton/Developer/AdversarialLLMInvestor/scripts/paper_broker.py", line 41, in account
+    return self.request('GET', '/v2/account')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/diegotanton/Developer/AdversarialLLMInvestor/scripts/paper_broker.py", line 33, in request
+    with urlopen(request, timeout=30) as response:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/diegotanton/opt/anaconda3/envs/news/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/diegotanton/opt/anaconda3/envs/news/lib/python3.12/urllib/request.py", line 515, in open
+    response = self._open(req, data)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/diegotanton/opt/anaconda3/envs/news/lib/python3.12/urllib/request.py", line 532, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/diegotanton/opt/anaconda3/envs/news/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/Users/diegotanton/opt/anaconda3/envs/news/lib/python3.12/urllib/request.py", line 1392, in https_open
+    return self.do_open(http.client.HTTPSConnection, req,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/diegotanton/opt/anaconda3/envs/news/lib/python3.12/urllib/request.py", line 1347, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+2026-11-29 13:48:06,077 | INFO | Starting daily RSS news update
+2026-11-29 13:48:06,079 | INFO | Looking back 26 hours
+2026-11-29 13:48:06,079 | INFO | Configured RSS feeds: 32
+2026-11-29 13:48:06,079 | INFO | Fetching RSS: Google News - Top Stories
+2026-11-29 13:48:08,085 | INFO | Fetched 38 entries from Google News - Top Stories
+2026-11-29 13:48:08,085 | INFO | Fetching RSS: Google News - World
+2026-11-29 13:48:09,745 | INFO | Fetched 70 entries from Google News - World
+2026-11-29 13:48:09,748 | INFO | Fetching RSS: Google News - US
+2026-11-29 13:48:10,539 | INFO | Fetched 70 entries from Google News - US
+2026-11-29 13:48:10,550 | INFO | Fetching RSS: Google News - Business
+2026-11-29 13:48:11,257 | INFO | Fetched 70 entries from Google News - Business
+2026-11-29 13:48:11,258 | INFO | Fetching RSS: Google News - Technology
+2026-11-29 13:48:12,068 | INFO | Fetched 70 entries from Google News - Technology
+2026-11-29 13:48:12,070 | INFO | Fetching RSS: Google News - Science
+2026-11-29 13:48:12,676 | INFO | Fetched 52 entries from Google News - Science
+2026-11-29 13:48:12,677 | INFO | Fetching RSS: Google News - Health
+2026-11-29 13:48:13,274 | INFO | Fetched 70 entries from Google News - Health
+2026-11-29 13:48:13,275 | INFO | Fetching RSS: Google News - Sports
+2026-11-29 13:48:14,005 | INFO | Fetched 70 entries from Google News - Sports
+2026-11-29 13:48:14,006 | INFO | Fetching RSS: Google News - Entertainment
+2026-11-29 13:48:14,591 | INFO | Fetched 70 entries from Google News - Entertainment
+2026-11-29 13:48:14,591 | INFO | Fetching RSS: BBC - Top Stories
+2026-11-29 13:48:15,104 | INFO | Fetched 25 entries from BBC - Top Stories
+2026-11-29 13:48:15,104 | INFO | Fetching RSS: BBC - World
+2026-11-29 13:48:15,175 | INFO | Fetched 25 entries from BBC - World
+2026-11-29 13:48:15,176 | INFO | Fetching RSS: BBC - Business
+2026-11-29 13:48:15,332 | INFO | Fetched 55 entries from BBC - Business
+2026-11-29 13:48:15,333 | INFO | Fetching RSS: BBC - Technology
+2026-11-29 13:48:15,721 | INFO | Fetched 21 entries from BBC - Technology
+2026-11-29 13:48:15,722 | INFO | Fetching RSS: BBC - Science
+2026-11-29 13:48:15,863 | INFO | Fetched 42 entries from BBC - Science
+2026-11-29 13:48:15,864 | INFO | Fetching RSS: BBC - Health
+2026-11-29 13:48:16,194 | INFO | Fetched 57 entries from BBC - Health
+2026-11-29 13:48:16,194 | INFO | Fetching RSS: NPR - News
+2026-11-29 13:48:16,669 | INFO | Fetched 10 entries from NPR - News
+2026-11-29 13:48:16,669 | INFO | Fetching RSS: NYT - Home Page
+2026-11-29 13:48:17,165 | INFO | Fetched 14 entries from NYT - Home Page
+2026-11-29 13:48:17,166 | INFO | Fetching RSS: NYT - World
+2026-11-29 13:48:17,396 | INFO | Fetched 58 entries from NYT - World
+2026-11-29 13:48:17,397 | INFO | Fetching RSS: NYT - US
+2026-11-29 13:48:17,703 | INFO | Fetched 20 entries from NYT - US
+2026-11-29 13:48:17,703 | INFO | Fetching RSS: NYT - Business
+2026-11-29 13:48:17,877 | INFO | Fetched 48 entries from NYT - Business
+2026-11-29 13:48:17,878 | INFO | Fetching RSS: NYT - Technology
+2026-11-29 13:48:17,993 | INFO | Fetched 23 entries from NYT - Technology
+2026-11-29 13:48:17,993 | INFO | Fetching RSS: NYT - Science
+2026-11-29 13:48:18,135 | INFO | Fetched 20 entries from NYT - Science
+2026-11-29 13:48:18,135 | INFO | Fetching RSS: NYT - Health
+2026-11-29 13:48:18,256 | INFO | Fetched 20 entries from NYT - Health
+2026-11-29 13:48:18,256 | INFO | Fetching RSS: Guardian - World
+2026-11-29 13:48:18,653 | INFO | Fetched 45 entries from Guardian - World
+2026-11-29 13:48:18,654 | INFO | Fetching RSS: Guardian - US
+2026-11-29 13:48:18,882 | INFO | Fetched 33 entries from Guardian - US
+2026-11-29 13:48:18,883 | INFO | Fetching RSS: Guardian - Business
+2026-11-29 13:48:19,067 | INFO | Fetched 19 entries from Guardian - Business
+2026-11-29 13:48:19,068 | INFO | Fetching RSS: Guardian - Technology
+2026-11-29 13:48:19,406 | INFO | Fetched 36 entries from Guardian - Technology
+2026-11-29 13:48:19,406 | INFO | Fetching RSS: Guardian - Science
+2026-11-29 13:48:19,739 | INFO | Fetched 27 entries from Guardian - Science
+2026-11-29 13:48:19,749 | INFO | Fetching RSS: CNN - Top Stories
+2026-11-29 13:48:19,993 | WARNING | Retrying (Retry(total=2, connect=3, read=3, redirect=None, status=None)) after connection broken by 'SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)'))': /rss/cnn_topstories.rss
+2026-11-29 13:48:22,240 | WARNING | Retrying (Retry(total=1, connect=3, read=3, redirect=None, status=None)) after connection broken by 'SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)'))': /rss/cnn_topstories.rss
+2026-11-29 13:48:26,494 | WARNING | Retrying (Retry(total=0, connect=3, read=3, redirect=None, status=None)) after connection broken by 'SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)'))': /rss/cnn_topstories.rss
+2026-11-29 13:48:26,796 | ERROR | Failed RSS feed: CNN - Top Stories
+Traceback (most recent call last):
+  File "/Users/diegotanton/opt/anaconda3/envs/news/lib/python3.12/site-packages/urllib3/connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+  File "/Users/diegotanton/opt/anaconda3/envs/news/lib/python3.12/site-packages/urllib3/connectionpool.py", line 1106, in _validate_conn
+    conn.connect()
+  File "/Users/diegotanton/opt/anaconda3/envs/news/lib/python3.12/site-packages/urllib3/connection.py", line 796, in connect
+    sock_and_verified = _ssl_wrap_socket_and_match_hostname(
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/diegotanton/opt/anaconda3/envs/news/lib/python3.12/site-packages/urllib3/connection.py", line 975, in _ssl_wrap_socket_and_match_hostname
+    ssl_sock = ssl_wrap_socket(
+               ^^^^^^^^^^^^^^^^
+  File "/Users/diegotanton/opt/anaconda3/envs/news/lib/python3.12/site-packages/urllib3/util/ssl_.py", line 433, in ssl_wrap_socket
+    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/diegotanton/opt/anaconda3/envs/news/lib/python3.12/site-packages/urllib3/util/ssl_.py", line 477, in _ssl_wrap_socket_impl
+    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/diegotanton/opt/anaconda3/envs/news/lib/python3.12/ssl.py", line 455, in wrap_socket
+    return self.sslsocket_class._create(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/diegotanton/opt/anaconda3/envs/news/lib/python3.12/ssl.py", line 1041, in _create
+    self.do_handshake()
+  File "/Users/diegotanton/opt/anaconda3/envs/news/lib/python3.12/ssl.py", line 1319, in do_handshake
+    self._sslobj.do_handshake()
+ssl.SSLEOFError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/diegotanton/opt/anaconda3/envs/news/lib/python3.12/site-packages/urllib3/connectionpool.py", line 788, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/Users/diegotanton/opt/anaconda3/envs/news/lib/python3.12/site-packages/urllib3/connectionpool.py", line 488, in _make_request
+    raise new_e
+urllib3.exceptions.SSLError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/diegotanton/opt/anaconda3/envs/news/lib/python3.12/site-packages/requests/adapters.py", line 696, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "/Users/diegotanton/opt/anaconda3/envs/news/lib/python3.12/site-packages/urllib3/connectionpool.py", line 872, in urlopen
+    return self.urlopen(
+           ^^^^^^^^^^^^^
+  File "/Users/diegotanton/opt/anaconda3/envs/news/lib/python3.12/site-packages/urllib3/connectionpool.py", line 872, in urlopen
+    return self.urlopen(
+           ^^^^^^^^^^^^^
+  File "/Users/diegotanton/opt/anaconda3/envs/news/lib/python3.12/site-packages/urllib3/connectionpool.py", line 872, in urlopen
+    return self.urlopen(
+           ^^^^^^^^^^^^^
+  File "/Users/diegotanton/opt/anaconda3/envs/news/lib/python3.12/site-packages/urllib3/connectionpool.py", line 842, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "/Users/diegotanton/opt/anaconda3/envs/news/lib/python3.12/site-packages/urllib3/util/retry.py", line 543, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='rss.cnn.com', port=443): Max retries exceeded with url: /rss/cnn_topstories.rss (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)')))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/diegotanton/Developer/AdversarialLLMInvestor/scripts/news_collect.py", line 825, in collect_articles
+    articles = fetch_feed(
+               ^^^^^^^^^^^
+  File "/Users/diegotanton/Developer/AdversarialLLMInvestor/scripts/news_collect.py", line 719, in fetch_feed
+    response = session.get(
+               ^^^^^^^^^^^^
+  File "/Users/diegotanton/opt/anaconda3/envs/news/lib/python3.12/site-packages/requests/sessions.py", line 671, in get
+    return self.request("GET", url, params=params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/diegotanton/opt/anaconda3/envs/news/lib/python3.12/site-packages/requests/sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/diegotanton/opt/anaconda3/envs/news/lib/python3.12/site-packages/requests/sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/diegotanton/opt/anaconda3/envs/news/lib/python3.12/site-packages/requests/adapters.py", line 727, in send
+    raise SSLError(e, request=request)
+requests.exceptions.SSLError: HTTPSConnectionPool(host='rss.cnn.com', port=443): Max retries exceeded with url: /rss/cnn_topstories.rss (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)')))
+2026-11-29 13:48:26,843 | INFO | Fetching RSS: CNN - World
+2026-11-29 13:48:27,183 | WARNING | Retrying (Retry(total=2, connect=3, read=3, redirect=None, status=None)) after connection broken by 'SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)'))': /rss/edition_world.rss
+2026-11-29 13:48:29,516 | WARNING | Retrying (Retry(total=1, connect=3, read=3, redirect=None, status=None)) after connection broken by 'SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)'))': /rss/edition_world.rss
+2026-11-29 13:48:33,701 | WARNING | Retrying (Retry(total=0, connect=3, read=3, redirect=None, status=None)) after connection broken by 'SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)'))': /rss/edition_world.rss
+2026-11-29 13:48:34,355 | ERROR | Failed RSS feed: CNN - World
+Traceback (most recent call last):
+  File "/Users/diegotanton/opt/anaconda3/envs/news/lib/python3.12/site-packages/urllib3/connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+  File "/Users/diegotanton/opt/anaconda3/envs/news/lib/python3.12/site-packages/urllib3/connectionpool.py", line 1106, in _validate_conn
+    conn.connect()
+  File "/Users/diegotanton/opt/anaconda3/envs/news/lib/python3.12/site-packages/urllib3/connection.py", line 796, in connect
+    sock_and_verified = _ssl_wrap_socket_and_match_hostname(
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/diegotanton/opt/anaconda3/envs/news/lib/python3.12/site-packages/urllib3/connection.py", line 975, in _ssl_wrap_socket_and_match_hostname
+    ssl_sock = ssl_wrap_socket(
+               ^^^^^^^^^^^^^^^^
+  File "/Users/diegotanton/opt/anaconda3/envs/news/lib/python3.12/site-packages/urllib3/util/ssl_.py", line 433, in ssl_wrap_socket
+    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/diegotanton/opt/anaconda3/envs/news/lib/python3.12/site-packages/urllib3/util/ssl_.py", line 477, in _ssl_wrap_socket_impl
+    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/diegotanton/opt/anaconda3/envs/news/lib/python3.12/ssl.py", line 455, in wrap_socket
+    return self.sslsocket_class._create(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/diegotanton/opt/anaconda3/envs/news/lib/python3.12/ssl.py", line 1041, in _create
+    self.do_handshake()
+  File "/Users/diegotanton/opt/anaconda3/envs/news/lib/python3.12/ssl.py", line 1319, in do_handshake
+    self._sslobj.do_handshake()
+ssl.SSLEOFError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/diegotanton/opt/anaconda3/envs/news/lib/python3.12/site-packages/urllib3/connectionpool.py", line 788, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/Users/diegotanton/opt/anaconda3/envs/news/lib/python3.12/site-packages/urllib3/connectionpool.py", line 488, in _make_request
+    raise new_e
+urllib3.exceptions.SSLError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/diegotanton/opt/anaconda3/envs/news/lib/python3.12/site-packages/requests/adapters.py", line 696, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "/Users/diegotanton/opt/anaconda3/envs/news/lib/python3.12/site-packages/urllib3/connectionpool.py", line 872, in urlopen
+    return self.urlopen(
+           ^^^^^^^^^^^^^
+  File "/Users/diegotanton/opt/anaconda3/envs/news/lib/python3.12/site-packages/urllib3/connectionpool.py", line 872, in urlopen
+    return self.urlopen(
+           ^^^^^^^^^^^^^
+  File "/Users/diegotanton/opt/anaconda3/envs/news/lib/python3.12/site-packages/urllib3/connectionpool.py", line 872, in urlopen
+    return self.urlopen(
+           ^^^^^^^^^^^^^
+  File "/Users/diegotanton/opt/anaconda3/envs/news/lib/python3.12/site-packages/urllib3/connectionpool.py", line 842, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "/Users/diegotanton/opt/anaconda3/envs/news/lib/python3.12/site-packages/urllib3/util/retry.py", line 543, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='rss.cnn.com', port=443): Max retries exceeded with url: /rss/edition_world.rss (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)')))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/diegotanton/Developer/AdversarialLLMInvestor/scripts/news_collect.py", line 825, in collect_articles
+    articles = fetch_feed(
+               ^^^^^^^^^^^
+  File "/Users/diegotanton/Developer/AdversarialLLMInvestor/scripts/news_collect.py", line 719, in fetch_feed
+    response = session.get(
+               ^^^^^^^^^^^^
+  File "/Users/diegotanton/opt/anaconda3/envs/news/lib/python3.12/site-packages/requests/sessions.py", line 671, in get
+    return self.request("GET", url, params=params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/diegotanton/opt/anaconda3/envs/news/lib/python3.12/site-packages/requests/sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/diegotanton/opt/anaconda3/envs/news/lib/python3.12/site-packages/requests/sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/diegotanton/opt/anaconda3/envs/news/lib/python3.12/site-packages/requests/adapters.py", line 727, in send
+    raise SSLError(e, request=request)
+requests.exceptions.SSLError: HTTPSConnectionPool(host='rss.cnn.com', port=443): Max retries exceeded with url: /rss/edition_world.rss (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)')))
+2026-11-29 13:48:34,359 | INFO | Fetching RSS: AP - Top News
+2026-11-29 13:48:34,975 | ERROR | Failed RSS feed: AP - Top News
+Traceback (most recent call last):
+  File "/Users/diegotanton/Developer/AdversarialLLMInvestor/scripts/news_collect.py", line 825, in collect_articles
+    articles = fetch_feed(
+               ^^^^^^^^^^^
+  File "/Users/diegotanton/Developer/AdversarialLLMInvestor/scripts/news_collect.py", line 724, in fetch_feed
+    response.raise_for_status()
+  File "/Users/diegotanton/opt/anaconda3/envs/news/lib/python3.12/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://apnews.com/hub/ap-top-news?format=rss
+2026-11-29 13:48:34,979 | INFO | Fetching RSS: Al Jazeera
+2026-11-29 13:48:35,588 | INFO | Fetched 25 entries from Al Jazeera
+2026-11-29 13:48:35,589 | INFO | RSS collection complete: 29 successful feeds, 3 failed feeds, 1203 raw entries
+2026-11-29 13:48:35,610 | INFO | 480 unique recent publisher articles remain after filtering/deduplication
+2026-11-29 13:48:35,611 | INFO | Skipped 648 old entries and 0 undated entries
+2026-11-29 13:48:35,612 | INFO | Embedding articles 1-200 of 480
+2026-11-29 13:48:39,550 | INFO | HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-11-29 13:48:39,792 | INFO | Embedding articles 201-400 of 480
+2026-11-29 13:48:40,799 | INFO | HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-11-29 13:48:41,050 | INFO | Embedding articles 401-480 of 480
+2026-11-29 13:48:41,422 | INFO | HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-11-29 13:48:41,596 | INFO | Clustering 480 articles
+2026-11-29 13:48:42,320 | INFO | 426 distinct story clusters found
+2026-11-29 13:48:42,330 | INFO | Top 20 clusters before GPT summarization:
+2026-11-29 13:48:42,330 | INFO | #1 | score=20.48 | sources=6 | articles=7 | Eisenkot appears to reject Netanyahu’s push for unity government deal
+2026-11-29 13:48:42,332 | INFO | #2 | score=19.75 | sources=5 | articles=5 | Mike Love, a Beach Boys founder who kept surf vibes alive for decades, dies at 85
+2026-11-29 13:48:42,332 | INFO | #3 | score=19.29 | sources=5 | articles=5 | Magnitude 5 earthquake hits LA area and triggers more than 40 aftershocks
+2026-11-29 13:48:42,333 | INFO | #4 | score=17.96 | sources=4 | articles=5 | Spain voting in election that could put far right in power for first time since Franco
+2026-11-29 13:48:42,333 | INFO | #5 | score=16.06 | sources=3 | articles=3 | US travelers face busy airports and foul weather as Thanksgiving weekend ends
+2026-11-29 13:48:42,333 | INFO | #6 | score=14.96 | sources=3 | articles=3 | Pakistan sends troops for Saudi Arabia's defence amid Houthi strikes
+2026-11-29 13:48:42,333 | INFO | #7 | score=14.66 | sources=3 | articles=3 | Argentina loses bid to halt oil drilling off nearby UK-held Falkland Islands
+2026-11-29 13:48:42,333 | INFO | #8 | score=14.10 | sources=2 | articles=3 | Antonelli wins in Qatar despite offering victory to Russell - BBC
+2026-11-29 13:48:42,334 | INFO | #9 | score=13.86 | sources=2 | articles=2 | Andy Reid: Chiefs benching struggling Harrison Butker in favor of Justin Tucker
+2026-11-29 13:48:42,334 | INFO | #10 | score=13.72 | sources=2 | articles=3 | Switzerland votes to ease strict restrictions on arms exports
+2026-11-29 13:48:42,334 | INFO | #11 | score=13.65 | sources=2 | articles=2 | No 10 says it still intends to bring in law to strip Peter Mandelson of peerage
+2026-11-29 13:48:42,334 | INFO | #12 | score=13.38 | sources=3 | articles=3 | Costa Rica bars UN rapporteur on Palestinian territories from entering the country
+2026-11-29 13:48:42,335 | INFO | #13 | score=13.25 | sources=2 | articles=2 | Man charged with murder of 16-year-old girl in Newham, east London
+2026-11-29 13:48:42,335 | INFO | #14 | score=13.20 | sources=2 | articles=3 | Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says
+2026-11-29 13:48:42,335 | INFO | #15 | score=12.79 | sources=2 | articles=2 | Spanish general election 2026: live results
+2026-11-29 13:48:42,335 | INFO | #16 | score=12.78 | sources=2 | articles=2 | Marc Marquez: Eight-time MotoGP champion second in final race - BBC
+2026-11-29 13:48:42,335 | INFO | #17 | score=12.65 | sources=2 | articles=2 | Myanmar military airstrikes on wedding and market kill at least 30
+2026-11-29 13:48:42,335 | INFO | #18 | score=12.64 | sources=2 | articles=2 | Somali American Uber driver attacked near Minneapolis has died
+2026-11-29 13:48:42,335 | INFO | #19 | score=12.49 | sources=2 | articles=2 | What they're saying about Michigan after blowout loss at Ohio State: 'Kyle Whittingham must go'
+2026-11-29 13:48:42,335 | INFO | #20 | score=11.82 | sources=2 | articles=2 | Bondi Beach attack hero receives Australia’s highest bravery award
+2026-11-29 13:48:42,336 | INFO | Summarizing stories 1-20 of 100
+2026-11-29 13:48:53,094 | INFO | HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-11-29 13:48:53,330 | INFO | Summarizing stories 21-40 of 100
+2026-11-29 13:49:03,008 | INFO | HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-11-29 13:49:03,020 | INFO | Summarizing stories 41-60 of 100
+2026-11-29 13:49:12,636 | INFO | HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-11-29 13:49:12,649 | INFO | Summarizing stories 61-80 of 100
+2026-11-29 13:49:23,190 | INFO | HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-11-29 13:49:23,194 | INFO | Summarizing stories 81-100 of 100
+2026-11-29 13:49:31,475 | INFO | HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-11-29 13:49:31,496 | INFO | Wrote /Users/diegotanton/Developer/AdversarialLLMInvestor/data/2026-11-29.json
+2026-11-29 13:49:31,496 | INFO | Wrote /Users/diegotanton/Developer/AdversarialLLMInvestor/data/latest.json
+2026-11-29 13:49:31,496 | INFO | Wrote /Users/diegotanton/Developer/AdversarialLLMInvestor/data/2026-11-29.debug.json
+2026-11-29 13:49:31,497 | INFO | Daily RSS news update complete
+2026-11-29 13:49:33,300 | INFO | 2026-11-29: 100 unprocessed stories
+2026-11-29 13:49:33,300 | INFO | Event Memory: stories 1-10 of 100 for 2026-11-29
+2026-11-29 13:49:34,153 | INFO | HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-11-29 13:49:47,423 | INFO | HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-11-29 13:49:48,224 | INFO | HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-11-29 13:49:48,235 | INFO | Event Memory: stories 11-20 of 100 for 2026-11-29
+2026-11-29 13:49:48,612 | INFO | HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-11-29 13:50:01,038 | INFO | HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-11-29 13:50:01,524 | INFO | HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-11-29 13:50:01,526 | INFO | Event Memory: stories 21-30 of 100 for 2026-11-29
+2026-11-29 13:50:01,809 | INFO | HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-11-29 13:50:15,226 | INFO | HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-11-29 13:50:15,460 | INFO | HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-11-29 13:50:15,482 | INFO | Event Memory: stories 31-40 of 100 for 2026-11-29
+2026-11-29 13:50:15,693 | INFO | HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-11-29 13:50:29,282 | INFO | HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-11-29 13:50:29,518 | INFO | HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-11-29 13:50:29,524 | INFO | Event Memory: stories 41-50 of 100 for 2026-11-29
+2026-11-29 13:50:29,743 | INFO | HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-11-29 13:50:41,734 | INFO | HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-11-29 13:50:42,100 | INFO | HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-11-29 13:50:42,103 | INFO | Event Memory: stories 51-60 of 100 for 2026-11-29
+2026-11-29 13:50:42,326 | INFO | HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-11-29 13:50:54,423 | INFO | HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-11-29 13:50:54,643 | INFO | HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-11-29 13:50:54,646 | INFO | Event Memory: stories 61-70 of 100 for 2026-11-29
+2026-11-29 13:50:54,946 | INFO | HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-11-29 13:51:08,969 | INFO | HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-11-29 13:51:09,202 | INFO | HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-11-29 13:51:09,206 | INFO | Event Memory: stories 71-80 of 100 for 2026-11-29
+2026-11-29 13:51:09,430 | INFO | HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-11-29 13:51:22,133 | INFO | HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-11-29 13:51:22,355 | INFO | HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-11-29 13:51:22,360 | INFO | Event Memory: stories 81-90 of 100 for 2026-11-29
+2026-11-29 13:51:22,854 | INFO | HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-11-29 13:51:36,459 | INFO | HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-11-29 13:51:36,700 | INFO | HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-11-29 13:51:36,704 | INFO | Event Memory: stories 91-100 of 100 for 2026-11-29
+2026-11-29 13:51:36,966 | INFO | HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-11-29 13:51:48,771 | INFO | HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-11-29 13:51:48,997 | INFO | HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-11-29 13:51:49,038 | INFO | Wrote /Users/diegotanton/Developer/AdversarialLLMInvestor/data/2026-11-29.enriched.json
+2026-11-29 13:51:49,038 | INFO | Wrote /Users/diegotanton/Developer/AdversarialLLMInvestor/data/enriched_latest.json
+2026-11-29 13:51:49,068 | INFO | Event Memory complete
+2026-11-29 13:51:51,933 | INFO | Generating trading narrative with gpt-5.6-terra
+2026-11-29 13:51:55,549 | INFO | HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-11-29 13:51:55,860 | WARNING | Trends unavailable: [Errno 11] Resource deadlock avoided
+2026-11-29 13:51:55,875 | INFO | Sending daily brief to dio.tanton@gmail.com
+2026-11-29 13:51:57,981 | INFO | Email sent successfully
+Position management: Command '['/Users/diegotanton/opt/anaconda3/envs/news/bin/python', '-u', '-m', 'scripts.position_manager']' returned non-zero exit status 1.
