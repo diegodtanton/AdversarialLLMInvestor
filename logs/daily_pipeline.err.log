@@ -35551,3 +35551,23 @@ requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://apne
 2026-12-01 10:24:07,805 | INFO | Gilman analyzing stories 41-50 of 100
 2026-12-01 10:24:52,994 | INFO | HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
 2026-12-01 10:24:52,999 | INFO | Gilman analyzing stories 51-60 of 100
+2026-12-01 10:25:46,456 | INFO | HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-12-01 10:25:46,462 | INFO | Gilman analyzing stories 61-70 of 100
+2026-12-01 10:26:49,588 | INFO | HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-12-01 10:26:49,595 | INFO | Gilman analyzing stories 71-80 of 100
+2026-12-01 10:27:47,340 | INFO | HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-12-01 10:27:47,353 | INFO | Gilman analyzing stories 81-90 of 100
+2026-12-01 10:29:00,370 | INFO | HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-12-01 10:29:00,438 | INFO | Gilman analyzing stories 91-100 of 100
+2026-12-01 10:30:39,688 | INFO | HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-12-01 10:30:39,741 | INFO | Gilman produced 0 candidates
+2026-12-01 10:30:41,582 | INFO | Starting Brody
+2026-12-01 10:30:41,583 | INFO | Evaluating 0 Gilman candidates
+2026-12-01 10:30:41,589 | INFO | Brody decision: NO_TRADE
+2026-12-01 10:30:41,589 | INFO | Brody complete
+2026-12-01 10:30:43,572 | INFO | Generating trading narrative with gpt-5.6-terra
+2026-12-01 10:30:47,879 | INFO | HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-12-01 10:30:48,083 | WARNING | Trends unavailable: [Errno 11] Resource deadlock avoided
+2026-12-01 10:30:48,097 | INFO | Sending daily brief to dio.tanton@gmail.com
+2026-12-01 10:30:55,343 | INFO | Email sent successfully
+Position management: Command '['/Users/diegotanton/opt/anaconda3/envs/news/bin/python', '-u', '-m', 'scripts.position_manager']' returned non-zero exit status 1.
